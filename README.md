@@ -12,7 +12,9 @@ Magyar szókitaláló játék (Wordle-szerű) a böngészőben, egyedül vagy ba
 
 ## Felépítés
 
-- `index.html`, `style.css`, `app.js` – a játék
+- `index.html`, `style.css`, `app.js` – a játék (CsD arculat: fekete-arany, vágott sarkok, világos/sötét téma)
+- `sound.js` – visszafogott hangeffektek WebAudio-val (nincs hangfájl), rezgés telefonon; a „Hang” gombbal némítható
+- `fonts/` – helyben tárolt Barlow és IBM Plex Sans betűtípusok
 - `words.js` – generált szólista (`python3 tools/build.py`)
 - `data/solutions.txt` – kitalálandó szavak (gyakori, szótári alakú szavak, kézzel szűrve)
 - `data/guesses.txt` – érvényes tippek (ragozott alakokkal)
@@ -27,3 +29,5 @@ A szólisták a következő szabad forrásokból készültek:
 - [FrequencyWords](https://github.com/hermitdave/FrequencyWords) magyar gyakorisági lista (Hermit Dave, OpenSubtitles alapján) – CC BY-SA 4.0. Ebből vettük a gyakori szóalakokat és a szavak gyakoriságát.
 
 A `data/` mappa szólistái ezért a CC BY-SA 4.0 feltételei szerint használhatók fel.
+
+A `fonts/` mappa betűtípusai (Barlow, IBM Plex Sans) az SIL Open Font License 1.1 alatt állnak; a licencszövegek a mappában találhatók.

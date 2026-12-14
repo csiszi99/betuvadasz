@@ -24,7 +24,8 @@ jobs:
           LOG_FORM_ENTRY: ${{ secrets.LOG_FORM_ENTRY }}
         run: |
           mkdir -p _site
-          cp index.html style.css app.js words.js .nojekyll _site/
+          cp index.html style.css app.js sound.js words.js .nojekyll _site/
+          cp -r fonts _site/fonts
           sed -i "s|__LOG_FORM_ID__|${LOG_FORM_ID}|; s|__LOG_FORM_ENTRY__|${LOG_FORM_ENTRY}|" _site/app.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
